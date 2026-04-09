@@ -1,0 +1,30 @@
+package com.trabalho.demo.service;
+
+import com.trabalho.demo.entity.AcessorioEntity;
+import com.trabalho.demo.repository.AcessorioRepository;
+import org.springframework.stereotype.Service;
+
+@Service
+public class AcessorioService {
+    public AcessorioRepository acessorioRepository;
+
+    public void AcessorioService(AcessorioRepository acessorioRepository){
+        this.acessorioRepository = acessorioRepository;
+    }
+
+    private AcessorioEntity mostrarAcessorios(Long id){
+        return (AcessorioEntity) acessorioRepository.getById(id);
+    }
+
+    private void cadastrarAcessorios(AcessorioEntity acessorio){
+        acessorioRepository.save(acessorio);
+    }
+
+    private void deletarAcessorios(Long id){
+        acessorioRepository.deleteAllById(id);
+    }
+
+    private void alterarAcessorios(String nome){
+        acessorioRepository.save();
+    }
+}

@@ -1,0 +1,35 @@
+package com.trabalho.demo.controller;
+
+import com.trabalho.demo.entity.VeiculoEntity;
+import com.trabalho.demo.service.VeiculoService;
+import org.springframework.web.bind.annotation.*;
+
+@RestController
+@RequestMapping("/veiculos")
+public class VeiculoController {
+    public VeiculoService veiculoService;
+
+    public void VeiculoController(VeiculoService veiculoService){
+        this.veiculoService = veiculoService;
+    }
+
+    @GetMapping
+    private void mostrarVeiculos(long idVeiculo){
+        mostrarVeiculos(idVeiculo);
+    }
+
+    @PostMapping
+    private void cadastrarVeiculos(VeiculoEntity veiculo){
+        cadastrarVeiculos(veiculo);
+    }
+
+    @DeleteMapping
+    private void deletarVeiculo(long idVeiculo){
+        deletarVeiculo(idVeiculo);
+    }
+
+    @PutMapping
+    private void alterarVeiculos(String modelo, int anoFabricacao, String text){
+        alterarVeiculos(modelo, anoFabricacao, text);
+    }
+}

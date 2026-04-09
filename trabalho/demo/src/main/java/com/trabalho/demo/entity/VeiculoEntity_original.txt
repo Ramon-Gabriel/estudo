@@ -1,0 +1,45 @@
+package com.trabalho.demo.entity;
+
+import jakarta.persistence.Entity;
+import jakarta.persistence.GeneratedValue;
+import jakarta.persistence.GenerationType;
+import jakarta.persistence.Id;
+
+@Entity
+public class VeiculoEntity {
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    public Long idVeiculo;
+
+    private String modelo;
+    private int anoFabricacao;
+    private String text;
+
+    public VeiculoEntity() {}
+
+    public VeiculoEntity(String modelo, int anoFabricacao, String text) {
+        this.modelo = modelo;
+        this.anoFabricacao = anoFabricacao;
+        this.text = text;
+    }
+
+    public String getModelo() {
+        return modelo;
+    }
+    public int getAnoFabricacao() {
+        return anoFabricacao;
+    }
+    public String getText() {
+        return text;
+    }
+
+    public void setModelo(String modelo) {
+        this.modelo = modelo;
+    }
+    public void setAnoFabricação(int anoFabricacao) {
+        this.anoFabricacao = anoFabricacao;
+    }
+    public void setText(String text) {
+        this.text = text;
+    }
+}

@@ -1,0 +1,35 @@
+package com.trabalho.demo.controller;
+
+import com.trabalho.demo.entity.AcessorioEntity;
+import com.trabalho.demo.service.AcessorioService;
+import org.springframework.web.bind.annotation.*;
+
+@RestController
+public class AcessorioController {
+    public AcessorioService acessorioService;
+
+    public void AcessorioController(AcessorioService acessorioService){
+        this.acessorioService = acessorioService;
+    }
+
+    @GetMapping
+    private void mostrarAcessorios(long id){
+        mostrarAcessorios(id);
+    }
+
+    @PostMapping
+    private void cadastrarAcessorios(AcessorioEntity acessorio){
+        cadastrarAcessorios(acessorio);
+    }
+
+    @DeleteMapping
+    private void deletarAcessorios(long id){
+        deletarAcessorios(id);
+    }
+
+    @PutMapping
+    private void alterarAcessorios(String nome){
+        alterarAcessorios(nome);
+    }
+
+}

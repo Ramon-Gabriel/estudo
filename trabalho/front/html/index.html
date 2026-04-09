@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Veiculos</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    
+    <h1>Cadastro de Veiculo</h1>
+
+    <div>
+	<input type="hidden" id="id">
+
+        <input type="text" id="modelo" placeholder="Modelo">
+        <input type="number" id="anoFabricacao" placeholder="Ano de Fabricação">
+        <input type="text" id="placa" placeholder="Placa">
+
+	<h3>Acessórios</h3>
+
+	<div id="lista-acessorios"></div>
+
+	<button onclick="adicionarAcessorio()">+ Acessório</button>
+
+        <button onclick="cadastrar()">cadastrar</button>
+    </div>
+
+    <div>
+        <h2>Cadastros</h2>
+        <div id="lista-veiculos"></div>
+    </div>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>

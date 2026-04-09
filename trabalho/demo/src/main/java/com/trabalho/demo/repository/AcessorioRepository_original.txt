@@ -1,0 +1,11 @@
+package com.trabalho.demo.repository;
+
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
+
+@Repository
+public interface AcessorioRepository extends JpaRepository<Long, id> {
+    Object getById(Long id);
+
+    void deleteAllById(Long id);
+}

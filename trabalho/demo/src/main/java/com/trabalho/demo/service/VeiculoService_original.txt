@@ -1,0 +1,30 @@
+package com.trabalho.demo.service;
+
+import com.trabalho.demo.entity.VeiculoEntity;
+import com.trabalho.demo.repository.VeiculoRepository;
+import org.springframework.stereotype.Service;
+
+@Service
+public class VeiculoService {
+    public VeiculoRepository veiculoRepository;
+
+    public void VeiculoService(VeiculoEntity veiculoEntity){
+        this.veiculoRepository = veiculoRepository;
+    }
+
+    private VeiculoEntity mostrarVeiculos(Long idVeiculo){
+        return (VeiculoEntity) veiculoRepository.getById(idVeiculo);
+    }
+
+    private void cadastrarVeiculos(VeiculoEntity veiculo){
+        veiculoRepository.save(veiculo);
+    }
+
+    private void deletarVeiculo(Long idVeiculo){
+        veiculoRepository.deleteAllById(idVeiculo);
+    }
+
+    private void alterarVeiculos(String modelo, int anoFabricacao, String text){
+        veiculoRepository.save();
+    }
+}
